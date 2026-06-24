@@ -32,3 +32,8 @@
 ## 4. ช่องทางการติดต่อ 📱📢
 - **อีเมลจริง :** ```aodrock5551@gmail.com```
 - **ลิงก์โซเชียลมีเดีย :** ```aodrock5551@gmail.com```
+
+<img width="498" height="396" alt="NeetAnimeGIF" src="https://github.com/user-attachments/assets/c53c724b-e753-4d1e-a9ca-dfb1a46b03ed" /> <img width="498" height="409" alt="TohruGIF" src="https://github.com/user-attachments/assets/4644eac6-2f61-4d29-85b5-4973ee9aa0c6" />
+
+
+
